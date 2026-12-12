@@ -1,0 +1,1 @@
+https://github.com/keiyoushi/extensions/raw/repo/index.pb
